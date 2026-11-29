@@ -166,6 +166,11 @@ functions. I send the production bugs I hit upstream.
 
 <!-- OSS-STATS:END -->
 
+<a href="https://ossinsight.io/analyze/hsdfat"><img src="./profile/stats.svg" alt="GitHub stats for hsdfat: pull requests, merged pull requests, issues and repositories contributed to" /></a>
+
+Pull request, review and per-repository history on
+[OSS Insight](https://ossinsight.io/analyze/hsdfat).
+
 ### Selected fixes
 
 Hand-picked from the list above: fixes that stopped data loss, crashes, or
